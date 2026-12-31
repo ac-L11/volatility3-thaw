@@ -1,0 +1,12 @@
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.dmp
+*.raw
+*.elf
+*.elf.xz
+*.iso
+*.vdi
+demo/build/payload.exe
+demo/build/waits_*.exe
+demo/build/payload32.exe
